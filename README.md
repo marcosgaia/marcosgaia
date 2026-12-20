@@ -37,6 +37,19 @@
 
 ---
 
+### 📂 Repositórios por categoria
+
+| Categoria | Repositórios | |
+|---|---|---|
+| ☁️ Azure: administração e estudos | [azure-monitoring-lab](https://github.com/marcosgaia/azure-monitoring-lab) · [azure-admin-study](https://github.com/marcosgaia/azure-admin-study) · [guia-azure-estudantes](https://github.com/marcosgaia/guia-azure-estudantes) | [ver todos](https://github.com/marcosgaia?tab=repositories&q=topic%3Aazure) |
+| 🤖 Azure: Inteligência Artificial | [azure-ai-content-filters-lab](https://github.com/marcosgaia/azure-ai-content-filters-lab) · [azure-ai-customer-feedback-search](https://github.com/marcosgaia/azure-ai-customer-feedback-search) · [speech-text-sentiment-azure](https://github.com/marcosgaia/speech-text-sentiment-azure) · [azure-article-translator-2025](https://github.com/marcosgaia/azure-article-translator-2025) · [chatbot-pdf-content](https://github.com/marcosgaia/chatbot-pdf-content) · [anti-fraude-azure](https://github.com/marcosgaia/anti-fraude-azure) | [ver todos](https://github.com/marcosgaia?tab=repositories&q=topic%3Ainteligencia-artificial) |
+| 📊 Machine Learning e dados | [marcosgaia-sorveteria-predicao-vendas](https://github.com/marcosgaia/marcosgaia-sorveteria-predicao-vendas) · [modelo-de-aluguel-bike-dio](https://github.com/marcosgaia/modelo-de-aluguel-bike-dio) | [ver todos](https://github.com/marcosgaia?tab=repositories&q=topic%3Amachine-learning) |
+| 🐧 Linux, infraestrutura e Docker | [Projeto-Linux-de-Infra](https://github.com/marcosgaia/Projeto-Linux-de-Infra) · [Projeto-2-Linux-de-Infra](https://github.com/marcosgaia/Projeto-2-Linux-de-Infra) · [toshiro-shibakita](https://github.com/marcosgaia/toshiro-shibakita) | [ver todos](https://github.com/marcosgaia?tab=repositories&q=topic%3Ainfraestrutura) |
+| 🚀 Projetos pessoais | [PagAlerta](https://github.com/marcosgaia/PagAlerta) · [condogptek](https://github.com/marcosgaia/condogptek) · [bot-zte-painel-azul](https://github.com/marcosgaia/bot-zte-painel-azul) | [ver todos](https://github.com/marcosgaia?tab=repositories&q=topic%3Aprojeto-pessoal) |
+| 📚 Outros estudos | [anpd-estudo](https://github.com/marcosgaia/anpd-estudo) · [dio-lab-open-source](https://github.com/marcosgaia/dio-lab-open-source) | [ver todos](https://github.com/marcosgaia?tab=repositories&q=topic%3Aestudos) |
+
+---
+
 ### 📊 Estatísticas
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=marcosgaia&show_icons=true&theme=tokyonight&hide_border=true"/>
